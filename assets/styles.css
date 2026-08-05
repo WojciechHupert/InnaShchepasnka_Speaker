@@ -384,6 +384,25 @@ main {
   transform: translateX(4px);
 }
 
+.sh-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  margin-top: 8px;
+}
+
+.sh-hero-actions .sh-hero-next {
+  margin-top: 0;
+}
+
+@media (max-width: 560px) {
+  .sh-hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
 @media (max-width: 900px) {
   .sh-hero-new-grid {
     grid-template-columns: 1fr;
