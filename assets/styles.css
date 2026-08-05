@@ -1,27 +1,27 @@
 :root {
-  --sh-bg: #F1EBE2; /* Mist and warm earth from the field photograph */
-  --sh-surface: #F7F3ED;
-  --sh-surface-soft: #E5D5BE;
-  --sh-evergreen: #2D3D2C;
-  --sh-lemon: #D7AD70;
-  --sh-yellow-green: #C28E50;
-  --sh-medium-jungle: #69785A;
-  --sh-sea-green: #465C43;
+  --sh-bg: #F7F1F5; /* Light tint of the banner's blush */
+  --sh-surface: #FFF9FD;
+  --sh-surface-soft: #ECDAE6;
+  --sh-evergreen: #2B1027; /* Banner aubergine */
+  --sh-lemon: #FF66C4; /* Banner pink */
+  --sh-yellow-green: #E956B1;
+  --sh-medium-jungle: #AA6284;
+  --sh-sea-green: #4B3141;
   
   /* Mapping to Functional Variables */
   --sh-blue: var(--sh-medium-jungle);
   --sh-blue-dark: var(--sh-evergreen);
   --sh-accent: var(--sh-lemon);
-  --sh-text: #25261F;
-  --sh-text-soft: #55564B;
-  --sh-border-subtle: rgba(45, 61, 44, 0.16);
+  --sh-text: #2B1027;
+  --sh-text-soft: #6B5364;
+  --sh-border-subtle: rgba(43, 16, 39, 0.16);
   
-  --sh-glow-color: rgba(215, 173, 112, 0.32);
+  --sh-glow-color: rgba(255, 102, 196, 0.28);
   
   --sh-radius-lg: 32px;
   --sh-radius-pill: 999px;
-  --sh-shadow-soft: 0 10px 30px -10px rgba(26, 46, 26, 0.08);
-  --sh-shadow-premium: 0 30px 60px -12px rgba(26, 46, 26, 0.12);
+  --sh-shadow-soft: 0 10px 30px -10px rgba(43, 16, 39, 0.1);
+  --sh-shadow-premium: 0 30px 60px -12px rgba(43, 16, 39, 0.16);
   --sh-font-sans: "Inter", system-ui, -apple-system, sans-serif;
   --sh-font-serif: "Playfair Display", serif;
 
@@ -131,20 +131,20 @@ main {
 .sh-btn-primary {
   background: var(--sh-lemon);
   color: var(--sh-evergreen);
-  box-shadow: 0 12px 30px rgba(183, 126, 69, 0.25);
+  box-shadow: 0 12px 30px rgba(255, 102, 196, 0.25);
   transition: transform 200ms ease, box-shadow 200ms ease, background 200ms ease;
-  border: 1px solid rgba(25, 56, 31, 0.1);
+  border: 1px solid rgba(43, 16, 39, 0.12);
 }
 
 .sh-btn-primary:hover {
   transform: translateY(-1px) scale(1.02);
-  box-shadow: 0 18px 40px rgba(183, 126, 69, 0.35);
+  box-shadow: 0 18px 40px rgba(255, 102, 196, 0.38);
   background: var(--sh-yellow-green);
 }
 
 .sh-btn-primary:focus-visible {
   outline: 0;
-  box-shadow: 0 0 0 2px #ffffff, 0 0 0 5px rgba(74, 140, 66, 0.7);
+  box-shadow: 0 0 0 2px #ffffff, 0 0 0 5px rgba(170, 98, 132, 0.7);
 }
 
 .sh-btn-secondary {
@@ -224,10 +224,10 @@ main {
   width: 100%;
   max-width: 530px;
   border-radius: 28px;
-  background: linear-gradient(135deg, #f3f4ff, #fef7ff);
+  background: linear-gradient(135deg, var(--sh-surface-soft), var(--sh-surface));
   padding: 14px;
   box-shadow: var(--sh-shadow-soft);
-  border: 1px solid rgba(198, 205, 228, 0.7);
+  border: 1px solid rgba(170, 98, 132, 0.35);
   transform: rotate(-2deg);
   transform-origin: center;
   transition: transform 260ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 260ms ease;
@@ -241,7 +241,7 @@ main {
 
 .sh-hero-card:hover {
   transform: rotate(-1deg) translateY(-4px) scale(1.03);
-  box-shadow: 0 26px 60px rgba(15, 23, 42, 0.32);
+  box-shadow: 0 26px 60px rgba(43, 16, 39, 0.28);
 }
 
 /* --- NEW HERO LAYOUT --- */
@@ -297,10 +297,10 @@ main {
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(241, 235, 226, 0.98) 0%,
-    rgba(241, 235, 226, 0.94) 36%,
-    rgba(241, 235, 226, 0.55) 58%,
-    rgba(241, 235, 226, 0.08) 78%
+    rgba(247, 241, 245, 0.98) 0%,
+    rgba(247, 241, 245, 0.94) 36%,
+    rgba(247, 241, 245, 0.55) 58%,
+    rgba(247, 241, 245, 0.08) 78%
   );
   pointer-events: none;
 }
@@ -342,8 +342,8 @@ main {
   font-size: 0.9rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: #F7F3ED;
-  background: rgba(45, 61, 44, 0.94);
+  color: #ECDAE6;
+  background: rgba(43, 16, 39, 0.95);
   border-radius: 3px;
   padding: 10px 14px;
   align-self: flex-start;
@@ -401,7 +401,7 @@ main {
   }
 
   .sh-hero-new-media::after {
-    background: linear-gradient(to bottom, transparent 68%, rgba(241, 235, 226, 0.88) 100%);
+    background: linear-gradient(to bottom, transparent 68%, rgba(247, 241, 245, 0.88) 100%);
   }
   
   .sh-hero-blend-img {
@@ -483,7 +483,7 @@ main {
 }
 
 .sh-section-dark p {
-  color: #cbd5e1;
+  color: #ECDAE6;
 }
 
 
@@ -522,7 +522,7 @@ main {
   width: 40px;
   height: 40px;
   border-radius: 999px;
-  background: rgba(74, 140, 66, 0.1);
+  background: rgba(170, 98, 132, 0.12);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -544,8 +544,8 @@ main {
 
   .sh-card:hover {
     transform: translateY(-6px);
-    box-shadow: 0 22px 45px rgba(15, 23, 42, 0.16);
-    border-color: rgba(74, 140, 66, 0.25);
+    box-shadow: 0 22px 45px rgba(43, 16, 39, 0.16);
+    border-color: rgba(170, 98, 132, 0.35);
     background-color: #ffffff;
   }
 }
@@ -555,13 +555,13 @@ main {
   color: #ffffff;
   text-align: center;
   padding-block: 72px;
-  background-image: radial-gradient(circle at top left, #1e80ff, var(--sh-blue)),
-    radial-gradient(circle at bottom right, #0037a8, #00246b);
+  background-image: radial-gradient(circle at top left, #4B3141, var(--sh-blue)),
+    radial-gradient(circle at bottom right, #AA6284, #2B1027);
   background-blend-mode: screen, normal;
 }
 
 .sh-pricing .sh-section-header p {
-  color: rgba(241, 245, 255, 0.9);
+  color: rgba(236, 218, 230, 0.9);
 }
 
 .sh-faq-list {
@@ -597,13 +597,13 @@ main {
 }
 
 .sh-faq-item:hover {
-  background-color: rgba(243, 246, 255, 0.7);
+  background-color: rgba(236, 218, 230, 0.7);
   transform: translateY(-1px);
 }
 
 .sh-faq-item:focus-visible {
   outline: 0;
-  box-shadow: 0 0 0 2px rgba(74, 140, 66, 0.6);
+  box-shadow: 0 0 0 2px rgba(170, 98, 132, 0.7);
 }
 
 .sh-faq-answer {
@@ -676,14 +676,14 @@ main {
   flex: 1;
   border-radius: var(--sh-radius-pill);
   border: 1px solid rgba(255, 255, 255, 0.18);
-  background: rgba(5, 3, 10, 0.9);
-  color: var(--sh-text);
+  background: rgba(43, 16, 39, 0.94);
+  color: #ffffff;
   padding: 9px 14px;
   font-size: 0.9rem;
 }
 
 .sh-input::placeholder {
-  color: rgba(195, 189, 215, 0.7);
+  color: rgba(236, 218, 230, 0.72);
 }
 
 .sh-form-note {
@@ -1415,7 +1415,7 @@ main {
 /* --- ENHANCED CARD HOVER --- */
 @media (prefers-reduced-motion: no-preference) {
   .sh-card:hover .sh-card-icon {
-    background: rgba(199, 216, 34, 0.15);
+    background: rgba(255, 102, 196, 0.18);
     color: var(--sh-evergreen);
   }
 }
@@ -1489,8 +1489,8 @@ main {
 @media (prefers-reduced-motion: no-preference) {
   .sh-workshop-card:hover {
     transform: translateY(-6px);
-    box-shadow: 0 22px 45px rgba(15, 23, 42, 0.1);
-    border-color: rgba(74, 140, 66, 0.25);
+    box-shadow: 0 22px 45px rgba(43, 16, 39, 0.12);
+    border-color: rgba(170, 98, 132, 0.35);
   }
 }
 
