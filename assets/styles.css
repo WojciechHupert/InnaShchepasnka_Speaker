@@ -1018,6 +1018,38 @@ main {
   }
 }
 
+/* Speaking uses the full landscape photo, with its title aligned to the top. */
+.sh-page-header--speaking .sh-page-header-grid {
+  align-items: flex-start;
+}
+
+.sh-page-header--speaking h1 {
+  margin-bottom: 0;
+}
+
+.sh-page-header--speaking .sh-page-header-image {
+  width: 584px;
+  max-width: 100%;
+  flex-shrink: 1;
+}
+
+.sh-page-header--speaking .sh-page-header-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 24px;
+  mask-image: none;
+  -webkit-mask-image: none;
+}
+
+@media (max-width: 900px) {
+  .sh-page-header--speaking .sh-page-header-grid {
+    flex-direction: column;
+    align-items: stretch;
+    max-width: 584px;
+    gap: 24px;
+  }
+}
+
 .sh-content {
   padding-block: 160px; /* Expansive layout for better focus */
   max-width: 760px;
